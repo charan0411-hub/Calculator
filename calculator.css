@@ -43,8 +43,8 @@ button:hover{ background-color: hsl(0, 0%,40%);}
 
 button:active{ background-color: hsl(0, 0%,50%);}
 
-.buttoncolor{background-color: hsl(0, 61%, 54%);}
+.buttoncolor{background-color: hsl(66, 98%, 59%);}
 
-.buttoncolor:hover{background-color: hsl(0, 71%, 70%);}
+.buttoncolor:hover{background-color: hsl(65, 78%, 69%);}
 
-.buttoncolor:active{ background-color:hsl(0, 25%, 53%);}
+.buttoncolor:active{ background-color:hsl(66, 61%, 68%);}
